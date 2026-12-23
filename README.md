@@ -1,4 +1,4 @@
-<a href="https://www.dreamitbiz.com"><img src="https://www.dreamitbiz.com/og-image.png" alt="드림아이티비즈 DreamIT Biz" width="100%"></a>
+<a href="https://www.dreamitbiz.com"><img src="dreamitbiz-profile.svg" alt="드림아이티비즈 DreamIT Biz" width="100%"></a>
 
 <h1 align="center">웹으로 만드는 일과 배움</h1>
 
@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.dreamitbiz.com"><img src="https://img.shields.io/badge/홈페이지-A34E32?style=for-the-badge" alt="홈페이지"></a>
-  <a href="https://www.dreamitbiz.com/portfolio"><img src="https://img.shields.io/badge/포트폴리오-241F1C?style=for-the-badge" alt="포트폴리오"></a>
-  <a href="https://office-web.dreamitbiz.com"><img src="https://img.shields.io/badge/전체_사이트-241F1C?style=for-the-badge" alt="전체 사이트"></a>
-  <a href="https://www.dreamitbiz.com/contact"><img src="https://img.shields.io/badge/프로젝트_문의-A34E32?style=for-the-badge" alt="프로젝트 문의"></a>
+  <a href="https://www.dreamitbiz.com"><img src="https://img.shields.io/badge/홈페이지-0858EF?style=for-the-badge" alt="홈페이지"></a>
+  <a href="https://www.dreamitbiz.com/portfolio"><img src="https://img.shields.io/badge/포트폴리오-061C55?style=for-the-badge" alt="포트폴리오"></a>
+  <a href="https://office-web.dreamitbiz.com"><img src="https://img.shields.io/badge/전체_사이트-061C55?style=for-the-badge" alt="전체 사이트"></a>
+  <a href="https://www.dreamitbiz.com/contact"><img src="https://img.shields.io/badge/프로젝트_문의-0858EF?style=for-the-badge" alt="프로젝트 문의"></a>
 </p>
 
 ## 회사 소개
